@@ -35,7 +35,7 @@ jobs:
           cp C/Lz4/LICENSE-lz4.txt package/DOC/
           cp docs/compose/spec/lz4-support.md package/DOC/
           cp docs/smart-extract.md package/DOC/
-          cp CHANGELOG.txt package/
+          cp CHANGELOG.txt LICENSE package/
           git rev-parse HEAD > package/SOURCE_COMMIT.txt
           version=$(cat packaging/version.txt)
           tar -C package -czf "dist/7zip-$version-lz4-linux-x64.tar.gz" .

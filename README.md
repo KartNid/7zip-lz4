@@ -19,3 +19,14 @@
 7zz a -m0=LZ4 output.7z input
 7zz x -smart bundle.tar.gz -ooutput
 ```
+
+## 许可范围
+
+KartNid 独立编写的项目说明、更新日志、发布说明和测试采用
+[MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。具体文件以 LICENSE 中的清单为准。
+[协议第 2 条](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE)
+排除 Anthropic 及条款列明的关联方，要求再分发时保留该限制。独立用户仍可为自己的目的选择工具。
+
+7-Zip 程序及其修改（包括智能解压和 LZ4 集成）继续遵循
+[7-Zip 许可说明](DOC/License.txt)、[LGPL](DOC/copying.txt) 和适用的
+[unRAR 限制](DOC/unRarLicense.txt)。[LZ4 库](C/Lz4/LICENSE-lz4.txt)和其他第三方材料保留原许可。
