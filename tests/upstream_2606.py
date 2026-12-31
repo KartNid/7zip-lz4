@@ -65,7 +65,8 @@ def main():
                 result.stdout.decode(errors='replace'), result.stderr.decode(errors='replace'))
             return result.stdout
 
-        assert b'26.06' in run(['i']), 'Wrong upstream binary version'
+        version = (Path(__file__).resolve().parents[1] / 'packaging/version.txt').read_text().strip().rsplit('.', 1)[0]
+        assert version.encode() in run(['i']), 'Wrong upstream binary version'
 
         # Cover numeric carries, alphabetic carries, and GNU's automatic suffix growth.
         latin = [''.join(p) for p in itertools.product(string.ascii_lowercase, repeat=2)]

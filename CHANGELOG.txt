@@ -1,3 +1,8 @@
+26.07.1 / v26.07-lz4.1
+- Merge official 7-Zip 26.07, commit c1cca6e5e2f62b5db537c5ab7c2d918e6718cc9b.
+- Include upstream ISO, CRAMFS, CPIO, decoder and multithreading fixes.
+- Preserve LZ4, smart extraction, duplicate-file choices, multilingual installation, and existing regression coverage.
+
 26.06.1 / v26.06-lz4.1
 - Merge official 7-Zip 26.06, commit d3296e39e1f1f92c7b41c0c3848e65640428d42d.
 - Include upstream Linux split naming improvements, decoder fixes, and vulnerability fixes.

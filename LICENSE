@@ -6,8 +6,8 @@ extent KartNid holds the rights. It grants no rights over third-party
 material and imposes no additional conditions on the 7-Zip program.
 
   * The KartNid section of README.md and the custom CHANGELOG.txt
-  * docs/smart-extract.md, docs/windows-install.md, docs/upstream-26.06.md
-    and the original release notes in docs/releases/
+  * docs/smart-extract.md, docs/windows-install.md, docs/upstream-26.06.md,
+    docs/upstream-26.07.md and the original release notes in docs/releases/
   * Independent tests in tests/ (*.py, *.ps1 and *.cs)
 
 The same terms apply to copies of those documents packaged in DOC/ or
